@@ -9,8 +9,6 @@
 ![SQL](https://img.shields.io/badge/SQL-770523?style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-527FA6?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-D0D996?style=for-the-badge&logo=powerbi&logoColor=333333)
-![Git](https://img.shields.io/badge/Git-DD4E28?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-424B57?style=for-the-badge&logo=github&logoColor=white)
 
 Proyecto de análisis exploratorio de datos musicales de Spotify utilizando **Python, SQL, PostgreSQL y Power BI**.
 
