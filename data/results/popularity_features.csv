@@ -1,0 +1,4 @@
+popularity_group,energy,danceability,valence,acousticness
+Baja (0-39),0.65,0.558,0.487,0.315
+Media (40-69),0.626,0.575,0.452,0.324
+Alta (70-100),0.671,0.616,0.504,0.221
