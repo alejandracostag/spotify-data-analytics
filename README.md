@@ -1,138 +1,150 @@
-# Spotify Data Analytics: Exploring Music Trends
+# 🎧 Spotify Data Analytics
+### Explorando tendencias musicales mediante análisis de datos
 
-Análisis exploratorio de datos musicales de Spotify para estudiar la popularidad de las canciones, las diferencias entre géneros y la relación entre distintas características de audio.
+Proyecto de análisis exploratorio de datos musicales de Spotify utilizando **Python, SQL, PostgreSQL y Power BI**.
 
-El proyecto combina **Python, SQL y PostgreSQL**, con el objetivo de transformar datos musicales en información útil y visualizaciones que permitan identificar patrones.
+A través de la limpieza, transformación y visualización de más de **113.000 registros musicales**, se estudian patrones de popularidad y características sonoras para descubrir diferencias entre géneros musicales.
 
-## Tecnologías utilizadas
+---
 
-- **Python:** Pandas, NumPy, Matplotlib y Seaborn.
-- **SQL:** PostgreSQL.
-- **Entorno de análisis:** Jupyter Notebook.
-- **Visualización:** Power BI.
-- **Control de versiones:** Git y GitHub.
+## 📊 Dashboard de Power BI
 
-## Dataset
+El proyecto incluye un dashboard interactivo dividido en tres páginas:
 
-Se utiliza el [Spotify Tracks Dataset](https://huggingface.co/datasets/maharshipandya/spotify-tracks-dataset), que contiene aproximadamente 114.000 registros y 114 géneros musicales.
+### 01. Overview
 
-También está disponible en [Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset).
+Visión general del dataset mediante indicadores principales, popularidad por género y relaciones entre características musicales.
 
-El dataset incluye información sobre las canciones, sus artistas, álbumes, géneros y características de audio como:
+![Overview del dashboard](reports/screenshots/01_overview.png)
 
-- `danceability`: facilidad para bailar.
-- `energy`: intensidad y actividad.
-- `valence`: positividad musical.
-- `acousticness`: carácter acústico.
-- `tempo`: velocidad de la canción.
-- `popularity`: puntuación de popularidad.
+### 02. Audio Features
 
-La popularidad es una puntuación incluida en el dataset y no representa directamente el número de reproducciones reales.
+Análisis de las características musicales: energía, bailabilidad, valencia y acústica. Comparación de perfiles sonoros entre géneros.
 
-## Estructura del proyecto
+![Audio Features del dashboard](reports/screenshots/02_audio_features.png)
+
+### 03. Popularity & Genres
+
+Análisis de popularidad, ranking de géneros, canciones más populares, contenido explícito y mapas de calor.
+
+![Popularity & Genres del dashboard](reports/screenshots/03_popularity_genres.png)
+
+---
+
+## 📂 Fuente de los datos
+
+Para desarrollar este proyecto se ha utilizado el dataset **Spotify Tracks Dataset**, creado y publicado por **Maharshi Pandya**.
+
+- **Hugging Face:** https://huggingface.co/datasets/maharshipandya/spotify-tracks-dataset
+- **Kaggle:** https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset
+
+El dataset original contiene aproximadamente 114.000 registros musicales y 114 géneros, junto con información sobre canciones, artistas, álbumes y características de audio.
+
+Los datos utilizados han sido limpiados y procesados antes de realizar los análisis.
+
+---
+
+## 🛠️ Tecnologías utilizadas
+
+| Tecnología | Aplicación |
+|---|---|
+| Python | Limpieza, procesamiento y análisis |
+| Pandas y NumPy | Manipulación de datos |
+| Matplotlib y Seaborn | Visualización |
+| Jupyter Notebook | Análisis exploratorio |
+| SQL | Consultas y análisis de datos |
+| PostgreSQL | Gestión de bases de datos |
+| Power BI | Dashboard interactivo |
+| Git y GitHub | Control de versiones |
+
+---
+
+## 🔍 Desarrollo del proyecto
+
+### 1. Limpieza y preparación de datos
+- Eliminación de registros duplicados.
+- Tratamiento de valores nulos.
+- Revisión y conversión de tipos de datos.
+- Creación de variables derivadas, como duración en minutos y grupos de popularidad.
+
+### 2. Análisis exploratorio con Python
+- Distribución de popularidad.
+- Comparación de popularidad entre géneros.
+- Análisis de características musicales.
+- Estudio de correlaciones.
+- Comparación entre canciones explícitas y no explícitas.
+
+### 3. Análisis con SQL y PostgreSQL
+- Creación de tablas e índices.
+- Consultas de agregación y agrupación.
+- Ranking de géneros y canciones.
+- Análisis de popularidad y características musicales.
+
+### 4. Visualización con Power BI
+- Diseño de un dashboard de tres páginas.
+- Creación de medidas DAX.
+- Indicadores y filtros interactivos.
+- Gráficos comparativos, de distribución y mapas de calor.
+
+---
+
+## 📈 Resultados principales
+
+| Indicador | Resultado |
+|---|---:|
+| Registros tras la limpieza | 113.549 |
+| Géneros musicales | 114 |
+| Identificadores de canciones distintos | 89.740 |
+| Popularidad media | 33,32 |
+| Duración media | 3,80 minutos |
+
+### Algunas observaciones
+- Los géneros musicales presentan perfiles diferentes en energía, bailabilidad, valencia y acústica.
+- Las canciones explícitas presentan una popularidad media superior en este conjunto de datos.
+- Los distintos grupos de popularidad muestran diferencias en la duración media de las canciones.
+
+Estas observaciones describen asociaciones dentro del dataset y no implican relaciones causales.
+
+---
+
+## 📁 Estructura del proyecto
 
 ```text
 spotify-data-analytics/
 │
 ├── data/
-│   ├── raw/                  # Dataset original
-│   ├── processed/            # Dataset limpio
-│   ├── results/              # Resultados del análisis en Python
-│   └── sql_results/          # Exportaciones de consultas SQL
+│   ├── raw/
+│   ├── processed/
+│   └── results/
 │
 ├── notebooks/
 │   └── spotify_analysis.ipynb
+│
+├── reports/
+│   └── screenshots/
+│       ├── 01_overview.png
+│       ├── 02_audio_features.png
+│       └── 03_popularity_genres.png
 │
 ├── sql/
 │   ├── 01_create_table.sql
 │   └── 02_analysis_queries.sql
 │
 ├── src/
-│   ├── clean_and_analyze.py
-│   └── __init__.py
+│   ├── __init__.py
+│   └── clean_and_analyze.py
 │
-├── reports/                  # Gráficos y capturas del proyecto
 ├── import_spotify.py
 ├── test_connection.py
-├── POWER_BI_GUIDE.md
 ├── requirements.txt
+├── POWER_BI_GUIDE.md
 ├── .gitignore
 └── README.md
 ```
 
-## Proceso de análisis
+---
 
-### 1. Limpieza y preparación de datos
-
-Se realizan tareas de preparación para mejorar la calidad del dataset:
-
-- Eliminación de columnas de índice innecesarias.
-- Identificación y tratamiento de valores nulos.
-- Eliminación de registros duplicados exactos.
-- Comprobación de identificadores y géneros repetidos.
-- Conversión de la duración de milisegundos a minutos.
-- Generación de un dataset limpio para posteriores análisis.
-
-### 2. Análisis exploratorio con Python
-
-A través de Jupyter Notebook se estudian diferentes aspectos del catálogo musical:
-
-- Distribución de la popularidad.
-- Popularidad media por género.
-- Relación entre energía y bailabilidad.
-- Duración de las canciones y popularidad.
-- Comparación entre canciones explícitas y no explícitas.
-- Características musicales medias de cada género.
-- Comparación de características según el nivel de popularidad.
-- Correlaciones entre variables musicales.
-
-Las tablas agregadas se exportan en formato CSV para facilitar su reutilización.
-
-### 3. Consultas SQL con PostgreSQL
-
-Se utiliza PostgreSQL para almacenar y consultar los datos.
-
-El proyecto incluye:
-- Creación de la tabla de canciones.
-- Importación del dataset limpio.
-- Consultas de análisis y agregación.
-- Exportación de resultados para su posterior utilización.
-
-Los scripts SQL se encuentran en la carpeta `sql/`.
-
-### 4. Visualización con Power BI
-
-La siguiente fase del proyecto consiste en desarrollar un dashboard interactivo que permita explorar:
-
-- Indicadores generales del catálogo.
-- Popularidad por género.
-- Características musicales.
-- Relaciones entre variables.
-- Comparaciones entre grupos de canciones.
-
-Las instrucciones y propuestas de visualización están documentadas en `POWER_BI_GUIDE.md`.
-
-## Preguntas de análisis
-
-El proyecto busca responder a las siguientes preguntas:
-
-1. ¿Qué géneros presentan una mayor popularidad media?
-2. ¿Qué características musicales tienen las canciones más populares?
-3. ¿Existe una relación entre energía y bailabilidad?
-4. ¿Cómo se relaciona la duración con la popularidad?
-5. ¿Existen diferencias entre canciones explícitas y no explícitas?
-6. ¿Qué géneros presentan mayores niveles de energía y bailabilidad?
-
-## Resultados y limitaciones
-
-Los resultados deben interpretarse teniendo en cuenta algunas limitaciones:
-
-- Correlación no implica causalidad.
-- La popularidad no equivale a reproducciones reales.
-- Los géneros tienen una representación aproximadamente equilibrada en el dataset original, por lo que su número de registros no debe interpretarse como cuota de mercado.
-- Los resultados dependen de la muestra y de la fecha de recopilación del dataset.
-
-## Instalación y ejecución
+## ⚙️ Instalación y ejecución
 
 ### 1. Clonar el repositorio
 
@@ -144,22 +156,10 @@ cd spotify-data-analytics
 ### 2. Instalar dependencias
 
 ```bash
-python -m venv .venv
-```
-
-En Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-Instalar las dependencias:
-
-```bash
 pip install -r requirements.txt
 ```
 
-### 3. Añadir el dataset
+### 3. Descargar los datos
 
 Descargar el CSV desde la fuente original y guardarlo en:
 
@@ -167,26 +167,45 @@ Descargar el CSV desde la fuente original y guardarlo en:
 data/raw/spotify_tracks.csv
 ```
 
-### 4. Ejecutar el análisis
-
-Abrir el notebook:
+### 4. Ejecutar la limpieza
 
 ```bash
-jupyter notebook notebooks/spotify_analysis.ipynb
+py src/clean_and_analyze.py
 ```
 
-Ejecutar las celdas en orden para reproducir el análisis exploratorio y generar las tablas de resultados.
+Este script genera el dataset limpio y los resultados del análisis.
 
-### 5. PostgreSQL
+### 5. Ejecutar el análisis exploratorio
 
-Crear una base de datos PostgreSQL, importar el CSV limpio y ejecutar los scripts SQL incluidos en el repositorio.
+Abrir y ejecutar:
 
-### 6. Power BI
+```text
+notebooks/spotify_analysis.ipynb
+```
 
-Importar el CSV limpio en Power BI Desktop y seguir las indicaciones de `POWER_BI_GUIDE.md`.
+### 6. Trabajar con PostgreSQL
+
+Crear la base de datos, configurar las credenciales de conexión y ejecutar los scripts SQL de la carpeta `sql/`.
+
+### 7. Abrir el dashboard
+
+Importar el archivo limpio `data/processed/spotify_tracks_clean.csv` en Power BI y seguir las instrucciones de `POWER_BI_GUIDE.md`.
 
 ---
 
-**Proyecto personal de portfolio — Data Analytics**
+## 🎯 Objetivos de aprendizaje
 
-Python · SQL · PostgreSQL · Power BI
+- Ingeniería y procesamiento de datos.
+- Limpieza y transformación de datasets.
+- Análisis exploratorio y estadístico.
+- Bases de datos relacionales y SQL.
+- Visualización y comunicación de resultados.
+- Desarrollo de dashboards interactivos.
+
+---
+
+## 👩‍💻 Autora
+
+**Alejandra Costa**
+
+Proyecto desarrollado como parte de mi portfolio de Ingeniería de Datos.
