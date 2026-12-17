@@ -7,7 +7,7 @@ A través de la limpieza, transformación y visualización de más de **113.000 
 
 ---
 
-## 📊 Dashboard de Power BI
+## Dashboard de Power BI
 
 El proyecto incluye un dashboard interactivo dividido en tres páginas:
 
@@ -31,7 +31,7 @@ Análisis de popularidad, ranking de géneros, canciones más populares, conteni
 
 ---
 
-## 📂 Fuente de los datos
+## Fuente de los datos
 
 Para desarrollar este proyecto se ha utilizado el dataset **Spotify Tracks Dataset**, creado y publicado por **Maharshi Pandya**.
 
@@ -44,7 +44,7 @@ Los datos utilizados han sido limpiados y procesados antes de realizar los anál
 
 ---
 
-## 🛠️ Tecnologías utilizadas
+## Tecnologías utilizadas
 
 | Tecnología | Aplicación |
 |---|---|
@@ -59,7 +59,7 @@ Los datos utilizados han sido limpiados y procesados antes de realizar los anál
 
 ---
 
-## 🔍 Desarrollo del proyecto
+## Desarrollo del proyecto
 
 ### 1. Limpieza y preparación de datos
 - Eliminación de registros duplicados.
@@ -88,7 +88,7 @@ Los datos utilizados han sido limpiados y procesados antes de realizar los anál
 
 ---
 
-## 📈 Resultados principales
+## Resultados principales
 
 | Indicador | Resultado |
 |---|---:|
@@ -107,7 +107,7 @@ Estas observaciones describen asociaciones dentro del dataset y no implican rela
 
 ---
 
-## 📁 Estructura del proyecto
+## Estructura del proyecto
 
 ```text
 spotify-data-analytics/
@@ -144,7 +144,7 @@ spotify-data-analytics/
 
 ---
 
-## ⚙️ Instalación y ejecución
+## Instalación y ejecución
 
 ### 1. Clonar el repositorio
 
@@ -193,7 +193,7 @@ Importar el archivo limpio `data/processed/spotify_tracks_clean.csv` en Power BI
 
 ---
 
-## 🎯 Objetivos de aprendizaje
+## Objetivos de aprendizaje
 
 - Ingeniería y procesamiento de datos.
 - Limpieza y transformación de datasets.
@@ -204,7 +204,7 @@ Importar el archivo limpio `data/processed/spotify_tracks_clean.csv` en Power BI
 
 ---
 
-## 👩‍💻 Autora
+##  Autora
 
 **Alejandra Costa**
 
