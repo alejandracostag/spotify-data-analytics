@@ -1,6 +1,17 @@
 # 🎧 Spotify Data Analytics
 ### Explorando tendencias musicales mediante análisis de datos
 
+![Python](https://img.shields.io/badge/Python-527FA6?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-D81A67?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-9B5DE5?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-DD4E28?style=for-the-badge&logo=matplotlib&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F49AA2?style=for-the-badge&logo=jupyter&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-770523?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-527FA6?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-D0D996?style=for-the-badge&logo=powerbi&logoColor=333333)
+![Git](https://img.shields.io/badge/Git-DD4E28?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-424B57?style=for-the-badge&logo=github&logoColor=white)
+
 Proyecto de análisis exploratorio de datos musicales de Spotify utilizando **Python, SQL, PostgreSQL y Power BI**.
 
 A través de la limpieza, transformación y visualización de más de **113.000 registros musicales**, se estudian patrones de popularidad y características sonoras para descubrir diferencias entre géneros musicales.
@@ -62,12 +73,14 @@ Los datos utilizados han sido limpiados y procesados antes de realizar los anál
 ## Desarrollo del proyecto
 
 ### 1. Limpieza y preparación de datos
+
 - Eliminación de registros duplicados.
 - Tratamiento de valores nulos.
 - Revisión y conversión de tipos de datos.
 - Creación de variables derivadas, como duración en minutos y grupos de popularidad.
 
 ### 2. Análisis exploratorio con Python
+
 - Distribución de popularidad.
 - Comparación de popularidad entre géneros.
 - Análisis de características musicales.
@@ -75,12 +88,14 @@ Los datos utilizados han sido limpiados y procesados antes de realizar los anál
 - Comparación entre canciones explícitas y no explícitas.
 
 ### 3. Análisis con SQL y PostgreSQL
+
 - Creación de tablas e índices.
 - Consultas de agregación y agrupación.
 - Ranking de géneros y canciones.
 - Análisis de popularidad y características musicales.
 
 ### 4. Visualización con Power BI
+
 - Diseño de un dashboard de tres páginas.
 - Creación de medidas DAX.
 - Indicadores y filtros interactivos.
@@ -99,6 +114,7 @@ Los datos utilizados han sido limpiados y procesados antes de realizar los anál
 | Duración media | 3,80 minutos |
 
 ### Algunas observaciones
+
 - Los géneros musicales presentan perfiles diferentes en energía, bailabilidad, valencia y acústica.
 - Las canciones explícitas presentan una popularidad media superior en este conjunto de datos.
 - Los distintos grupos de popularidad muestran diferencias en la duración media de las canciones.
@@ -204,7 +220,7 @@ Importar el archivo limpio `data/processed/spotify_tracks_clean.csv` en Power BI
 
 ---
 
-##  Autora
+## Autora
 
 **Alejandra Costa**
 
